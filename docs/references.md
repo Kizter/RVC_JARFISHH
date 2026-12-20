@@ -105,6 +105,7 @@ Urutan percobaan yang paling murah lebih dulu:
 - Seed-VC, so-vits-svc, Applio: lisensi masing-masing; periksa sebelum memakai
   kode atau modelnya secara komersial.
 - Model `myvoice` dilatih dari audio publik konten kreator
-  [@JARFISH](https://www.youtube.com/@JARFISH) dan tidak dipublikasikan; dipakai
-  sendiri sebagai eksperimen. Referensi di atas bukan izin untuk mengkloning
-  suara orang lain tanpa persetujuan, apalagi menyebarkannya.
+  [@JARFISH](https://www.youtube.com/@JARFISH). Pemilik suara sudah memberi izin
+  untuk mempublikasikan model (per 20 Des 2026; unggahan biner masih menyusul).
+  Izin itu khusus untuk model ini, bukan untuk mengkloning suara orang lain
+  tanpa persetujuan.

@@ -4,7 +4,8 @@
 
 Melatih model RVC v2 dari suara konten kreator [@JARFISH](https://www.youtube.com/@JARFISH)
 di marimo molab, lalu memakainya sebagai voice changer real-time di PC lokal
-dengan w-okada/voice-changer. Pemakaian pribadi; model tidak dipublikasikan.
+dengan w-okada/voice-changer. Pemilik suara sudah mengizinkan publikasi model;
+unggahan biner masih menyusul, repo berisi kode + dokumentasi saja.
 
 - Training: molab, RTX Pro 6000 Blackwell 96 GB (sesi maks. 12 jam, idle 90 menit).
 - Inference: PC lokal, GTX 1650 4 GB / i5-13400F / 16 GB RAM.
@@ -21,15 +22,19 @@ dengan w-okada/voice-changer. Pemakaian pribadi; model tidak dipublikasikan.
   `models/myvoice/`: `myvoice.pth` 55.2 MB (valid, 463 entri zip) dan
   `myvoice.index` 200.5 MB (FAISS IVF1627, dim 768). Sesi sandbox itu sudah
   tidak dipakai lagi; sumber bisa diulang dari `cloud/README.md`.
-- Fase 3: belum mulai (real-time). Uji dengar model: **cukup memuaskan**,
+- Fase 3: selesai. Voice changer real-time dipasang dan dicek manual oleh
+  pemilik proyek (20 Des 2026), dinyatakan benar. Uji dengar: **cukup memuaskan**,
   suara masih agak robot — dugaan sampel kurang bersih, bukan kurang epoch.
+- Fase 4: selesai. Polish/penyesuaian juga dicek manual dan dinyatakan benar.
+- Izin: pemilik suara @JARFISH mengizinkan model dipublikasikan di GitHub dan
+  platform model suara. Biner belum diunggah; `.index` 200 MB tidak masuk GitHub.
 
 ## Repo
 
 Publik: <https://github.com/Kizter/RVC_JARFISHH> (kode + dokumentasi saja;
 `raw/`, `model/`, `dataset/`, `models/`, `tools/`, `.venv/` di-ignore lewat
 `.gitignore`). Dokumentasi proyek: `README.md`, `docs/training-run.md`,
-`cloud/README.md`.
+`docs/references.md`, `cloud/README.md`.
 
 ## Stack
 
