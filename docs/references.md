@@ -105,7 +105,7 @@ Urutan percobaan yang paling murah lebih dulu:
 - Seed-VC, so-vits-svc, Applio: lisensi masing-masing; periksa sebelum memakai
   kode atau modelnya secara komersial.
 - Model `myvoice` dilatih dari audio publik konten kreator
-  [@JARFISH](https://www.youtube.com/@JARFISH). Pemilik suara sudah memberi izin
-  untuk mempublikasikan model (per 20 Des 2026; unggahan biner masih menyusul).
-  Izin itu khusus untuk model ini, bukan untuk mengkloning suara orang lain
-  tanpa persetujuan.
+  [@JARFISH](https://www.youtube.com/@JARFISH). Pemilik suara memberi izin
+  publikasi, dan model tersedia di <https://huggingface.co/Kizter/Jarfish>
+  (per 20 Des 2026). Izin itu khusus untuk model ini, bukan untuk mengkloning
+  suara orang lain tanpa persetujuan.

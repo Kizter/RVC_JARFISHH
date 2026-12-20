@@ -4,8 +4,8 @@
 
 Melatih model RVC v2 dari suara konten kreator [@JARFISH](https://www.youtube.com/@JARFISH)
 di marimo molab, lalu memakainya sebagai voice changer real-time di PC lokal
-dengan w-okada/voice-changer. Pemilik suara sudah mengizinkan publikasi model;
-unggahan biner masih menyusul, repo berisi kode + dokumentasi saja.
+dengan w-okada/voice-changer. Pemilik suara mengizinkan publikasi; model sudah
+di <https://huggingface.co/Kizter/Jarfish>, repo GitHub berisi kode + dokumen.
 
 - Training: molab, RTX Pro 6000 Blackwell 96 GB (sesi maks. 12 jam, idle 90 menit).
 - Inference: PC lokal, GTX 1650 4 GB / i5-13400F / 16 GB RAM.
@@ -26,8 +26,10 @@ unggahan biner masih menyusul, repo berisi kode + dokumentasi saja.
   pemilik proyek (20 Des 2026), dinyatakan benar. Uji dengar: **cukup memuaskan**,
   suara masih agak robot — dugaan sampel kurang bersih, bukan kurang epoch.
 - Fase 4: selesai. Polish/penyesuaian juga dicek manual dan dinyatakan benar.
-- Izin: pemilik suara @JARFISH mengizinkan model dipublikasikan di GitHub dan
-  platform model suara. Biner belum diunggah; `.index` 200 MB tidak masuk GitHub.
+- Izin/publikasi: pemilik suara @JARFISH mengizinkan publikasi model. Biner
+  (`myvoice.pth` + `myvoice.index`) sudah diunggah ke HF
+  <https://huggingface.co/Kizter/Jarfish> (diverifikasi ukurannya); `.index`
+  200 MB tidak masuk GitHub karena batas file 100 MB.
 
 ## Repo
 

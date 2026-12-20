@@ -4,7 +4,7 @@
 
 **Model RVC v2 40k dari suara [@JARFISH](https://www.youtube.com/@JARFISH) untuk voice changer real-time di PC lokal.**
 
-[Training run](docs/training-run.md) · [Referensi & inspirasi](docs/references.md) · [Runbook molab](cloud/README.md) · [Konvensi kerja](AGENTS.md)
+[Model di Hugging Face](https://huggingface.co/Kizter/Jarfish) · [Training run](docs/training-run.md) · [Referensi & inspirasi](docs/references.md) · [Runbook molab](cloud/README.md) · [Konvensi kerja](AGENTS.md)
 
 </div>
 
@@ -17,9 +17,10 @@ molab (RTX Pro 6000 Blackwell 96 GB), inference di GTX 1650 4 GB / i5-13400F /
 > [!NOTE]
 > **Status: selesai.** Fase 0–2 diverifikasi lewat gate otomatis; Fase 3
 > (voice changer real-time) dan Fase 4 (polish) sudah dicek manual oleh pemilik
-> proyek dan dinyatakan benar (20 Des 2026). Pemilik suara juga sudah memberi
-> izin untuk mempublikasikan model. Unggahan biner masih menyusul — repo ini
-> untuk sementara berisi kode dan dokumentasi saja.
+> proyek dan dinyatakan benar (20 Des 2026). Pemilik suara memberi izin
+> publikasi, dan model sudah diunggah ke
+> [Hugging Face](https://huggingface.co/Kizter/Jarfish). Repo GitHub ini tetap
+> berisi kode dan dokumentasi saja.
 
 ## Ringkasan
 
@@ -31,7 +32,7 @@ molab (RTX Pro 6000 Blackwell 96 GB), inference di GTX 1650 4 GB / i5-13400F /
 | Training | 300 epoch, batch 8, 12.300 step, ±31 menit di molab |
 | Artefak | `myvoice.pth` 55,2 MB + `myvoice.index` 200,5 MB (FAISS IVF1627, dim 768) |
 | Inference | Real-time di PC lokal, diverifikasi manual |
-| Publikasi | Izin dari pemilik suara sudah ada; biner belum diunggah |
+| Publikasi | [huggingface.co/Kizter/Jarfish](https://huggingface.co/Kizter/Jarfish) — `.pth`, `.index`, dan model card |
 
 Uji dengar: **cukup memuaskan dan cocok**, dengan catatan timbre masih agak
 robot. Dugaan penyebabnya kebersihan sampel, bukan arsitektur atau jumlah epoch.
@@ -77,20 +78,30 @@ inference harus lokal agar latensi rendah dan tidak terkena batas sesi molab
 
 ## Artefak dan publikasi model
 
-| File | Ukuran | Status |
-|---|---|---|
-| `models/myvoice/myvoice.pth` | 55,2 MB | Torch checkpoint final, tersimpan lokal |
-| `models/myvoice/myvoice.index` | 200,5 MB | FAISS IVF1627, `nprobe=1`, dim 768; tersimpan lokal |
+Model dipublikasikan di **[Kizter/Jarfish](https://huggingface.co/Kizter/Jarfish)**
+dengan izin pemilik suara. Repo HF berisi dua biner dan model card; ukuran di
+remote sudah diverifikasi sama persis dengan file lokal.
 
-Izin dari pemilik suara sudah didapat untuk mempublikasikan model di GitHub dan
-di platform/katalog model suara.Repo tetap berisi kode + dokumentasi sampai
-unggahan biner dilakukan.
+| File | Ukuran | Isi |
+|---|---:|---|
+| `myvoice.pth` | 55.223.661 B | Torch checkpoint final RVC v2 |
+| `myvoice.index` | 200.480.419 B | FAISS IVF1627, `nprobe=1`, dim 768 |
+| `README.md` | ~3 KB | Model card: izin, pemakaian, setelan, batasan |
 
-> [!IMPORTANT]
-> GitHub menolak file lebih dari 100 MB, jadi `myvoice.index` (200,5 MB) tidak
-> bisa masuk ke repo maupun GitHub Releases. File itu perlu di-host terpisah
-> (misalnya repositori model di Hugging Face) atau dibuat ulang dari dataset.
-> `myvoice.pth` (55,2 MB) masih dalam batas GitHub. Tautan unduh belum tersedia.
+> [!NOTE]
+> GitHub menolak file lebih dari 100 MB, jadi `myvoice.index` tidak bisa masuk ke
+> repo ini maupun GitHub Releases. Kedua biner sengaja di-host di Hugging Face;
+> repo GitHub tetap menjaga kode + dokumentasi tanpa data pribadi.
+
+Unduh ke `models/myvoice/`:
+
+```powershell
+.venv\Scripts\hf.exe download Kizter/Jarfish myvoice.pth myvoice.index --local-dir models\myvoice
+```
+
+Atau lewat tautan langsung:
+[`myvoice.pth`](https://huggingface.co/Kizter/Jarfish/resolve/main/myvoice.pth) ·
+[`myvoice.index`](https://huggingface.co/Kizter/Jarfish/resolve/main/myvoice.index).
 
 ## Isi repo
 
