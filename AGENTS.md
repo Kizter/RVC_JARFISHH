@@ -15,8 +15,9 @@ di <https://huggingface.co/Kizter/Jarfish>, repo GitHub berisi kode + dokumen.
 
 - Fase 0: selesai. `jq`, skill `marimo-pair`, struktur folder, `cloud/molab_setup.sh`
   (idempoten), `cloud/molab_fetch.sh`, `scripts/molab_push.py`.
-- Fase 1: selesai. 351 klip, 35.0 menit, 160 MB di `dataset/clips/`, lolos
-  `scripts/inspect_dataset.py`. `Pokemon` dikecualikan (music bed).
+- Fase 1: selesai. 351 klip, 35.0 menit, 168.1 MB di `dataset/clips/`, lolos
+  `scripts/inspect_dataset.py`. `Pokemon` dikecualikan (music bed). Rincian
+  alur, parameter, dan rumus: `docs/dataset.md`.
 - Fase 2: selesai. Run penuh 26 Okt 2026 di molab: 351 klip, 300 epoch
   (~31 menit, 6.1 s/epoch, batch 8), 13 checkpoint + final. Artefak di
   `models/myvoice/`: `myvoice.pth` 55.2 MB (valid, 463 entri zip) dan
@@ -99,7 +100,7 @@ Voice-Model/
 ├─ models/           # .pth + .index hasil training
 ├─ scripts/          # prepare_dataset, inspect_dataset, molab_push
 ├─ cloud/            # molab_setup.sh, molab_fetch.sh, molab_pipeline.sh, README.md
-├─ docs/             # training-run.md (log run), references.md (sumber & inspirasi)
+├─ docs/             # dataset.md (alur+rumus), training-run.md (log), references.md (sumber)
 ├─ tools/            # jq portable
 ├─ .venv/            # Python lokal (numpy) untuk script dataset
 ├─ .agents/skills/   # marimo-pair

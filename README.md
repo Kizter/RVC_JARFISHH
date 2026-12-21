@@ -4,7 +4,7 @@
 
 **Model RVC v2 40k dari suara [@JARFISH](https://www.youtube.com/@JARFISH) untuk voice changer real-time di PC lokal.**
 
-[Model di Hugging Face](https://huggingface.co/Kizter/Jarfish) · [Training run](docs/training-run.md) · [Referensi & inspirasi](docs/references.md) · [Runbook molab](cloud/README.md) · [Konvensi kerja](AGENTS.md)
+[Model di Hugging Face](https://huggingface.co/Kizter/Jarfish) · [Dataset](docs/dataset.md) · [Training run](docs/training-run.md) · [Referensi & inspirasi](docs/references.md) · [Runbook molab](cloud/README.md) · [Konvensi kerja](AGENTS.md)
 
 </div>
 
@@ -115,6 +115,7 @@ Atau lewat tautan langsung:
 | `cloud/molab_fetch.sh` | Unduh + unzip dataset di sandbox |
 | `cloud/molab_pipeline.sh` | Pipeline training 7 tahap dengan gate jumlah file |
 | `cloud/README.md` | Runbook satu sesi molab dari setup sampai unduh artefak |
+| `docs/dataset.md` | Dataset training: diagram alur, parameter, rumus VAD/QC, statistik per sumber |
 | `docs/training-run.md` | Catatan run training `myvoice`: timeline, loss, masalah, verifikasi artefak |
 | `docs/references.md` | Sumber, referensi, inspirasi, dan panduan perbaikan kualitas |
 | `AGENTS.md` | Konvensi kerja, perintah, dan jebakan teknis |
